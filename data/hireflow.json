@@ -1,0 +1,160 @@
+{
+  "counters": {
+    "user": 2,
+    "job": 4,
+    "candidate": 5,
+    "note": 4,
+    "interview": 3,
+    "workflow": 4
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex Morgan",
+      "email": "admin@hireflow.local",
+      "passwordHash": "$2b$10$EuKBqcihGEC7LWG0PxizPuG7oaIfiTs5in/Ke1OeB.i0VaAUYE8hi",
+      "role": "Admin"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Product Designer",
+      "department": "Design",
+      "location": "New York, NY",
+      "openings": 1,
+      "status": "Open",
+      "owner": "Maya Patel",
+      "postedAt": "2026-03-15"
+    },
+    {
+      "id": 2,
+      "title": "Backend Engineer",
+      "department": "Engineering",
+      "location": "Remote",
+      "openings": 2,
+      "status": "Open",
+      "owner": "Liam Chen",
+      "postedAt": "2026-03-18"
+    },
+    {
+      "id": 3,
+      "title": "Growth Marketing Manager",
+      "department": "Marketing",
+      "location": "Austin, TX",
+      "openings": 1,
+      "status": "Interviewing",
+      "owner": "Noah Carter",
+      "postedAt": "2026-03-10"
+    }
+  ],
+  "candidates": [
+    {
+      "id": 1,
+      "name": "Ava Thompson",
+      "email": "ava.thompson@example.com",
+      "jobId": 2,
+      "stage": "Screening",
+      "score": 88,
+      "source": "LinkedIn",
+      "recruiter": "Liam Chen",
+      "appliedAt": "2026-03-20"
+    },
+    {
+      "id": 2,
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@example.com",
+      "jobId": 1,
+      "stage": "Interview",
+      "score": 92,
+      "source": "Portfolio",
+      "recruiter": "Maya Patel",
+      "appliedAt": "2026-03-19"
+    },
+    {
+      "id": 3,
+      "name": "Sofia Ramirez",
+      "email": "sofia.ramirez@example.com",
+      "jobId": 3,
+      "stage": "Offer",
+      "score": 95,
+      "source": "Referral",
+      "recruiter": "Noah Carter",
+      "appliedAt": "2026-03-12"
+    },
+    {
+      "id": 4,
+      "name": "Daniel Kim",
+      "email": "daniel.kim@example.com",
+      "jobId": 2,
+      "stage": "Applied",
+      "score": 79,
+      "source": "Inbound",
+      "recruiter": "Liam Chen",
+      "appliedAt": "2026-03-27"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "candidateId": 1,
+      "author": "Liam Chen",
+      "body": "Strong systems background. Good fit for distributed services work.",
+      "createdAt": "2026-04-01T22:26:57.073Z"
+    },
+    {
+      "id": 2,
+      "candidateId": 2,
+      "author": "Maya Patel",
+      "body": "Portfolio quality is excellent. Move to hiring manager review.",
+      "createdAt": "2026-04-01T22:26:57.073Z"
+    },
+    {
+      "id": 3,
+      "candidateId": 3,
+      "author": "Noah Carter",
+      "body": "Panel feedback was unanimous. Compensation approval requested.",
+      "createdAt": "2026-04-01T22:26:57.073Z"
+    }
+  ],
+  "interviews": [
+    {
+      "id": 1,
+      "candidateId": 2,
+      "title": "Portfolio Review",
+      "interviewer": "Priya Shah",
+      "scheduledAt": "2026-04-03T15:00:00.000Z",
+      "mode": "Video",
+      "status": "Scheduled"
+    },
+    {
+      "id": 2,
+      "candidateId": 3,
+      "title": "Final Panel",
+      "interviewer": "Hiring Committee",
+      "scheduledAt": "2026-04-02T18:00:00.000Z",
+      "mode": "Onsite",
+      "status": "Scheduled"
+    }
+  ],
+  "emailWorkflows": [
+    {
+      "id": 1,
+      "name": "New applicant acknowledgement",
+      "trigger": "Application received",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Interview confirmation",
+      "trigger": "Interview scheduled",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Offer reminder",
+      "trigger": "Offer pending > 3 days",
+      "status": "Draft"
+    }
+  ]
+}
